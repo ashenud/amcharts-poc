@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AMCHARTS POC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">AMCHARTS POC</a>
+  </div>
+</nav>
+
+<main class="container py-4">
+  <div class="row g-4">
+    <!-- Sidebar: Total Users -->
+    <div class="col-lg-3">
+      <div class="card shadow-sm rounded-4 h-100">
+        <div class="card-body">
+          <h6 class="text-muted">Total Logged Users</h6>
+          <div class="display-6 fw-bold" id="totalUsers">—</div>
+          <hr>
+          <div id="topList" class="vstack gap-2"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Map -->
+    <div class="col-lg-9">
+      <div class="card shadow-sm rounded-4">
+        <div class="card-body">
+          <div id="mapWrap">
+            <div id="chartdiv"></div>
+          </div>
+          <small class="text-muted d-block mt-2">
+            This is a static demo. Data is randomly generated for illustration purposes only.
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center py-3 small text-muted">
+  Static demo • copyright © <script>document.write(new Date().getFullYear());</script> • made by <a href="https://www.fiverr.com/s/6YA4zmw" target="_blank" rel="noopener">Ashen Udithamal</a>
+</footer>
+
+<!-- Vendor libs -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/geodata/worldLow.js"></script>
+<script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+
+<!-- App -->
+<script src="script.js"></script>
+</body>
+</html>
